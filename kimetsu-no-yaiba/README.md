@@ -8,5 +8,5 @@
 
 ### Responsive Preview (Desktop / Tablet / Mobile)
 
-![Responsive Website Preview - Kimetsu no Yaiba](kimetsu-responsive.jpg)
+![Responsive Website Preview - Kimetsu no Yaiba](Final Project _ Responsive Website - Kimetsu no Yaiba.png)
 ```[cite: 22]
